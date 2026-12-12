@@ -21,7 +21,7 @@ google-cloud-gax = "=1.15.0"
 google-cloud-wkt = "=1.11.0"
 http = "=1.6.0"
 parquet = { version = "=58.4.2", default-features = false, features = ["arrow", "zstd"] }
-prokrust-connector-sdk = { version = "=0.4.0-rc.2", git = "https://github.com/prokrust-ai/connector-sdk", rev = "4eea127ea6921edeaf9a026c14e6397d10bdab2a", features = ["controller", "google-source-auth"] }
+prokrust-connector-sdk = { version = "=0.4.0-rc.2", git = "https://github.com/prokrust-ai/connector-sdk", rev = "cbc0854186286ae800463c3e40c8942a89c1a822", features = ["controller", "google-source-auth"] }
 prost = "=0.14.6"
 reqwest = { version = "=0.13.5", default-features = false, features = ["form", "query", "rustls", "stream"] }
 ring = "=0.17.14"
