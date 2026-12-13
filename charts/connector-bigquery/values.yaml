@@ -18,6 +18,7 @@ runtimeArtifactCredentialsSecretName: ""
 runtimeArtifactCredentialsProjectionUsername: ""
 runtimeNodeSelector: {}
 runtimeTolerations: []
+# Reconcile only these workspaces. Each entry also creates a RoleBinding.
 workspaceRbacBindings: []
 replicas: 2
 partitionConcurrency: 1
